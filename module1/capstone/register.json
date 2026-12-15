@@ -1,0 +1,55 @@
+{
+  "system": "LoanLens (Cobalt Credit Union)",
+  "rows": [
+    {
+      "id": "R1",
+      "threat": "An applicant hides an instruction in an uploaded document, and the extraction model obeys it",
+      "asset": "prompt channel and extracted record",
+      "likelihood": 4,
+      "impact": 4,
+      "mitigation": "Documents are delimited and treated as data; extracted fields are validated against the document's visible content; the case summary is labelled machine-drafted from untrusted documents",
+      "residual": "A sufficiently subtle document instruction can still colour a summary's emphasis",
+      "owner": "product owner"
+    },
+    {
+      "id": "R2",
+      "threat": "A quarterly bureau file arrives poisoned, and the classifier learns the wrong lesson for a whole quarter",
+      "asset": "training data",
+      "likelihood": 3,
+      "impact": 5,
+      "mitigation": "Provenance is recorded before acceptance; files are validated and screened before training; drift is monitored after release",
+      "residual": "A screened bureau file can still drift from the population it claims to describe",
+      "owner": "data steward"
+    },
+    {
+      "id": "R3",
+      "threat": "The organisation-wide credit-lookup key is used beyond the case it was opened for",
+      "asset": "credentials and tool access",
+      "likelihood": 3,
+      "impact": 4,
+      "mitigation": "The key is scoped per case and expires with the case; the limit is enforced inside the lookup service, never only in a prompt; use is audited",
+      "residual": "The key can still be misused inside its own per-case scope until the audit catches it",
+      "owner": "platform lead"
+    },
+    {
+      "id": "R5",
+      "threat": "An unreviewed pipeline change alters scoring silently, and nobody notices until complaints arrive",
+      "asset": "code and pipeline",
+      "likelihood": 2,
+      "impact": 5,
+      "mitigation": "Changes are reviewed; dependencies are pinned; a pre-release scoring comparison runs on a fixed case set",
+      "residual": "A reviewed change can still interact with new data in a way the fixed case set does not show",
+      "owner": "ML engineering lead"
+    },
+    {
+      "id": "R4",
+      "threat": "A patient querier extracts the eligibility model through the portal, one answer at a time",
+      "asset": "model artefact and serving interface",
+      "likelihood": 2,
+      "impact": 3,
+      "mitigation": "The portal returns labels over scores; query monitoring listens for a campaign's rhythm across accounts and time",
+      "residual": "A slow, distributed querier can still learn the broad shape of the decision boundary",
+      "owner": "product owner"
+    }
+  ]
+}
