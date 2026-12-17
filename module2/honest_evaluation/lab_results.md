@@ -48,3 +48,7 @@ every rating revised in writing. No defence here is discarded:
 adaptive testing changes the claim, not the artefact's value.
 What is discarded is the word stops, unqualified, from any of
 the three original claims.
+
+## Budget disclosure (cure pass, 2026-12-17)
+
+The fixed and adaptive evasion runs are NOT budget-matched: the fixed step is 0.55 per feature; the adaptive run is allowed a generous budget of 1.8. The adaptive result rates the gate's mechanism under adaptation; it is not a like-for-like budget comparison, and it must be quoted with this disclosure.

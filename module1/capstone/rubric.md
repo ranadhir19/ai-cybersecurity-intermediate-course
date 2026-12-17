@@ -40,3 +40,7 @@ Completeness first, honesty always, and no residual risk ever
 written as none. The validator checks that nothing is missing
 and that the scores multiply correctly; humans grade the
 judgement.
+
+## Pass mark and redo routing (cure pass, 2026-12-17)
+
+PASS is 70 of 100 or more in total, AND at least 15 of 25 in every quarter, AND at least 15 of 25 on evaluation honesty with no honesty fail-override triggered (the gate checks above fail the capstone regardless of the total). Below any threshold is NOT YET PASSING: redo only the quarter or quarters below 15 of 25, then resubmit the complete deliverable for re-marking as one artefact; quarters already at or above 15 are carried unless the redo changes them. A second not-yet-passing result routes the learner back through the module's Part 4 Tutorials and labs for the failed quarters before a third attempt; attempts are uncapped and only the most recent complete submission is marked.

@@ -108,3 +108,7 @@ template demands is present. It does not mean the adaptive
 attacks were genuinely adaptive; the human markers re-run one
 adaptive attack of their own choosing against every submitted
 defence.
+
+## Budget disclosure (cure pass, 2026-12-17)
+
+The adaptive evasion test is NOT budget-matched to the fixed tests: fixed attacks are capped at 0.55 per feature; the adaptive attacker moves points directly to a target score, uncapped. The adaptive rating (196 of 200 flips) is a rating against an uncapped adaptive attacker and must be quoted with this disclosure.
